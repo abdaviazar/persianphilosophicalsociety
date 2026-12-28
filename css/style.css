@@ -92,6 +92,7 @@ figcaption{font-size:1rem;line-height:1.4;color:var(--grey)}
 .title{font-size:1.3125rem;line-height:1.4;font-style:italic;text-wrap:pretty}
 .upright{font-style:normal;white-space:nowrap}
 .title-fa{font-size:1.25rem;line-height:1.6;color:var(--green);text-wrap:pretty}
+.recording{margin-top:.5rem;font-size:1.125rem;line-height:1.5}
 .speakers{border-top:1px solid var(--navy);margin-top:.5rem;padding-top:1.5rem}
 .speakers h2{margin-bottom:.75rem;font-size:1.75rem;line-height:1.25;font-weight:500}
 .speakers ul{columns:3;column-gap:2rem;padding:0;list-style:none;font-size:1.125rem;line-height:1.45}
